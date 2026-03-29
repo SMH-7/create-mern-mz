@@ -1,0 +1,5 @@
+{
+  "appTitle": "{{PROJECT_NAME}}",
+  "navHome": "Home",
+  "footerCopyright": "© {{PROJECT_NAME}}"
+}

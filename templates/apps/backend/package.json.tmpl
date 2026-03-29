@@ -1,0 +1,29 @@
+{
+  "name": "backend",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/core/server.ts",
+    "build": "tsc",
+    "test": "vitest run --passWithNoTests",
+    "lint": "eslint src",
+    "export:openapi": "tsx src/core/export-openapi.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.0",
+    "mongoose": "^9.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.0",
+    "zod": "^4.0.0",
+    "@asteasolutions/zod-to-openapi": "^8.5.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "typescript": "^6.0.0",
+    "tsx": "^4.21.0",
+    "vitest": "^4.0.0",
+    "typescript-eslint": "^8.57.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.0"
+  }
+}

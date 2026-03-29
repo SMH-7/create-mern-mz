@@ -1,0 +1,71 @@
+{
+  "name": "create-mern-mz",
+  "version": "0.1.0",
+  "description": "CLI scaffolding tool for MERN monorepo applications with Express, React, MongoDB, Turborepo, and OpenAPI",
+  "type": "module",
+  "license": "MIT",
+  "author": "muazhassan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SMH-7/create-mern-mz.git"
+  },
+  "homepage": "https://github.com/SMH-7/create-mern-mz#readme",
+  "keywords": [
+    "mern",
+    "monorepo",
+    "scaffold",
+    "boilerplate",
+    "create-app",
+    "express",
+    "react",
+    "mongodb",
+    "mongoose",
+    "turborepo",
+    "openapi",
+    "zod",
+    "vite",
+    "typescript",
+    "styled-components",
+    "i18next",
+    "modular",
+    "cli",
+    "generator",
+    "starter",
+    "fullstack"
+  ],
+  "bin": {
+    "create-mern-mz": "./bin/create.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepublishOnly": "node bin/create.mjs --version",
+    "lint": "eslint src/ bin/",
+    "lint:fix": "eslint src/ bin/ --fix",
+    "format": "prettier --write src/ bin/",
+    "format:check": "prettier --check src/ bin/"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2"
+  },
+  "packageManager": "pnpm@10.29.3+sha512.498e1fb4cca5aa06c1dcf2611e6fafc50972ffe7189998c409e90de74566444298ffe43e6cd2acdc775ba1aa7cc5e092a8b7054c811ba8c5770f84693d33d2dc",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import-x": "^4.16.2",
+    "eslint-plugin-n": "^17.24.0",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-unicorn": "^64.0.0",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1"
+  }
+}
